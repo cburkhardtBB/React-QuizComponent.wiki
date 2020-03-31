@@ -1,7 +1,7 @@
 ## Configuration
 
 ### .env files
-Files of type .env are simple configuration text files that are used to define variables you want to pass into your application's environment. This file needs something similar to a parser to make it work. The parser reads the variable definitions one-by-one and parses them to the environment.
+Files of type .env are simple configuration text files that are used to define variables you want to pass into your application's environment. This file needs something similar to a parser to make it work. The parser reads the variable definitions one-by-one and parses them to the environment. The primary use case for environment variables is to limit the need to modify and re-release an application due to changes in configuration data. 
 
 ### Overview
 The current .env files have multiple values listed and only the necessary values should be uncommented. Environment variables, depending on how they are set, allow access control to different environments in the configuration such as UAT and PROD.
@@ -19,8 +19,12 @@ Request the .env file from one of the Project Leads.
 ### CGS-Community-Platform
 Repository Name: [**_cgs-community-platform_**](https://github.com/x-team/cgs-community-platform)
 
+***
+
 ### Caulfield-API-Service
 Repository Name: [**_cgs-caulfield-api_**](https://github.com/x-team/cgs-caulfield-api)
+
+***
 
 ### CGS-Frontend
 Repository Name: [**_cgs-caulfield-one-web_**](https://github.com/x-team/cgs-caulfield-one-web)
@@ -47,14 +51,12 @@ There are more environmental variables listed in the .env you will receive from 
 REACT_APP_API_TOKEN
 ```
 
-These last 2 environment variable should also be in the .env you receive. If they are not shown, then add them:
+These last 2 environment variables should also be included in the .env you receive. If they are not shown, then add them:
 ```
 CHOKIDAR_USEPOLLING=true
 REACT_APP_MAINTENANCE_MODE=false
 ```
 
-
+***
 
 ## Troubleshooting
-
-***

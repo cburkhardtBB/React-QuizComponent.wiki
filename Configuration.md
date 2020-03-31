@@ -150,4 +150,5 @@ The above address starts with **vqzw8gxd**. This combination of letters and numb
 
 _Sentral is Australia's cloud-based school management platform used by more than 3,000 schools._
 
+
 ## Troubleshooting

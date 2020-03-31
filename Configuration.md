@@ -50,7 +50,7 @@ SKIP_REDIRECT=false
 ```
 SENTRAL_TENANT=******
 SENTRAL_ENDPOINT=https://staging-sentral.caulfieldlife.com.au/restapi
-SENTRAL_KEY=aebae9cea53175932e6c9e360dfe32da
+SENTRAL_KEY=******************************** (get key from project lead)
 ```
 ***
 
@@ -60,6 +60,34 @@ Repository Name: [**_cgs-caulfield-api_**](https://github.com/x-team/cgs-caulfie
 Git Branch: `test`
 
 _NOTE: Make sure you use `test` branch regardless of what the README says. The `dev` branch has been decommissioned on 03/30/2020 and will no longer work._ 
+
+#### About this Service
+The **_cgs-caulfield-api_** is an Integration Service that orchestrates information between providers. The providers are as follows:
+- Sentral's API
+- Webhook Queue: management for Sentral's webhook updates
+- Cache
+- Azure Graph API Client
+
+The Services that use the information from Sentral are:
+- CGS Community Platform: cgs-community-platform
+- Links and Session Crawler
+
+##### How to run `dev` environment locally:
+1. Make sure that the SENTRAL_* staging values are not commented out. For example:
+```
+# STAGING
+SENTRAL_KEY=******************************** (get key from project lead)
+SENTRAL_ENDPOINT=https://staging-sentral.caulfieldlife.com.au/restapi
+```
+
+2. Make sure all other SENTRAL_* variables are commented out that are not being used
+3. Make sure that XHQ DEVELOPMENT tokens are not commented out
+```
+XHQ_API_ACCESS_TOKEN=superlongtokengoeshere.getitfromyourprojectlead
+XHQ_API_URL=https://dev.xhq-platform.com/graphql
+```
+
+
 ***
 
 ### CGS-Frontend
@@ -115,7 +143,7 @@ For example, CGS Caulfield API Service needs to pull the updated schema from CGS
 In order to login to the Caulfield website after launching **cgs-caulfield-one-web**, you will need to obtain a user list from a project lead. This list contains usernames and passwords you can use to login to the website.
 
 ### User Emails
-The list of test users have email addresses in the following format:
+The list of test users has email addresses in the following format:
 vqzw8gxd@caulfieldgs.vic.edu.au
 
 The above address starts with **vqzw8gxd**. This combination of letters and numbers is Sentral's Contact Code ("externalID" internally) that is needed to access users information.  

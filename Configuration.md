@@ -1,4 +1,4 @@
-## Configuration
+## Project Configuration
 
 ### .env files
 Files of type .env are simple configuration text files that are used to define variables you want to pass into your application's environment. This file needs something similar to a parser to make it work. The parser reads the variable definitions one-by-one and parses them to the environment. The primary use case for environment variables is to limit the need to modify and re-release an application due to changes in configuration data. 
@@ -9,25 +9,32 @@ The current .env files have multiple values listed and only the necessary values
 ### Where to get the .env files you need
 Request the .env file from one of the Project Leads.
 
-### Project Quick Links
+## Project Quick Links
 * [CGS Community Platform](#CGS-Community-Platform)
 * [CGS Caulfield API Service](#Caulfield-API-Service)
 * [CGS Frontend](#CGS-Frontend)
 
-***
 
 ### CGS-Community-Platform
 Repository Name: [**_cgs-community-platform_**](https://github.com/x-team/cgs-community-platform)
 
+Git Branch: `test`
+
+_NOTE: Make sure you use `test` branch regardless of what the README says. The `dev` branch has been decommissioned on 03/30/2020 and will no longer work._  
 ***
 
 ### Caulfield-API-Service
 Repository Name: [**_cgs-caulfield-api_**](https://github.com/x-team/cgs-caulfield-api)
 
+Git Branch: `test`
+
+_NOTE: Make sure you use `test` branch regardless of what the README says. The `dev` branch has been decommissioned on 03/30/2020 and will no longer work._ 
 ***
 
 ### CGS-Frontend
 Repository Name: [**_cgs-caulfield-one-web_**](https://github.com/x-team/cgs-caulfield-one-web)
+
+Git Branch: `production`
 
 ##### How to run `dev` environment locally:
 Make sure that the following environment variables are uncommented. The .env file may also contain values for the UAT or other environments. The person who sends you the file may be working in a different environment than `dev` at the time you receive the .env, so make sure that the items below are uncommented (remove the # in the .env), and any similar property names are commented out.
@@ -51,6 +58,8 @@ There are more environmental variables listed in the .env you will receive from 
 REACT_APP_API_TOKEN
 ```
 
+_NOTE: The REACT_APP_API_TOKEN that is currently shown in the .env for **cgs-caulfield-one-web** will not work. Reach out to a project lead for an updated token._
+
 These last 2 environment variables should also be included in the .env you receive. If they are not shown, then add them:
 ```
 CHOKIDAR_USEPOLLING=true
@@ -58,5 +67,28 @@ REACT_APP_MAINTENANCE_MODE=false
 ```
 
 ***
+
+## Start Order 
+Projects have to be started in specific order to work properly. The order is as follows:
+1. CGS Community Platform: command: `yarn dev`
+2. CGS Caulfield API Service: command: `yarn dev`
+3. CGS Frontend (one-web): command: `npm run start`
+
+Prior to running the projects above, make sure to go through the README's of each project and properly configure them. For example, you need to run `yarn` in the BE projects to install all dependencies. And you also need to update the schema from Sentral by running `yarn sentral:postman`, etc. Each project has its own dependencies that need to be met prior to launching or something will go wrong when you attempt to use the site. 
+
+_**The start order is important because of the update process:**_
+For example, CGS Caulfield API Service needs to pull the updated schema from CGS Community Platform. In order for that to happen, CGS Community Platform has to be running. 
+
+
+## User List
+In order to login to the Caulfield website after launching **cgs-caulfield-one-web**, you will need to obtain a user list from a project lead. This list contains usernames and passwords you can use to login to the website.
+
+### User Emails
+The list of test users have email addresses in the following format:
+vqzw8gxd@caulfieldgs.vic.edu.au
+
+The above address starts with **vqzw8gxd**. This combination of letters and numbers is Sentral's Contact Code ("externalID" internally) that is needed to access users information.  
+
+_Sentral is Australia's cloud-based school management platform used by more than 3,000 schools._
 
 ## Troubleshooting

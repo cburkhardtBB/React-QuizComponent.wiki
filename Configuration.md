@@ -13,7 +13,7 @@ You can start by creating an .env in each project from the root directory:
 cp .env.example .env
 ```
 
-Request the .env file from one of the Project Leads.
+Or, request the .env file from one of the Project Leads.
 
 ## Project Quick Links
 * [CGS Community Platform](#CGS-Community-Platform)

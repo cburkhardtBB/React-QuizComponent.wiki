@@ -7,6 +7,12 @@ Files of type .env are simple configuration text files that are used to define v
 The current .env files have multiple values listed and only the necessary values should be uncommented. Environment variables, depending on how they are set, allow access control to different environments in the configuration such as UAT and PROD.
 
 ### Where to get the .env files you need
+You can start by creating an .env in each project from the root directory:
+
+```bash
+cp .env.example .env
+```
+
 Request the .env file from one of the Project Leads.
 
 ## Project Quick Links
@@ -21,6 +27,31 @@ Repository Name: [**_cgs-community-platform_**](https://github.com/x-team/cgs-co
 Git Branch: `test`
 
 _NOTE: Make sure you use `test` branch regardless of what the README says. The `dev` branch has been decommissioned on 03/30/2020 and will no longer work._  
+
+**Important: An instance of this project needs to be running first before any other project is launched. The other projects listed here use CGS-Community-Platform (a.k.a Community API) to reach Sentral's API.**
+
+#### Getting started
+For the most part, you do not need to touch the .env file that you will get from the project lead. However, there are a couple things to check to make sure that this is configured correctly.
+
+1. Make sure you have generated the `privateKey.pem` key as instructed in the README
+```bash
+yarn # install all dependencies
+yarn pem:generate # run it once to generete the required privateKey.pem
+```
+
+2. `CGS_ACCESS_KEY` and `CGS_SECRET_KEY` need to be uncommented 
+3. For local testing, make sure `PRISMA_ENDPOINT=http://localhost:4466` is uncommented 
+4. The following values must match or redirects will not work when you login to the website:
+```
+REDIRECT_URL=http://localhost:3000/login
+SKIP_REDIRECT=false
+```
+5. Sentral variables also need to be uncommented as follows:
+```
+SENTRAL_TENANT=******
+SENTRAL_ENDPOINT=https://staging-sentral.caulfieldlife.com.au/restapi
+SENTRAL_KEY=aebae9cea53175932e6c9e360dfe32da
+```
 ***
 
 ### Caulfield-API-Service

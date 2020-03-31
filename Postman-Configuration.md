@@ -15,5 +15,9 @@ src/provider/sentral/collection.json
 3. Import the collection to Postman
 4. Open any of the endpoints and start by configuring Presets. (example shows endpoint: activity-gaurdian-link)
 
+**Locate Presets in the UI of Postman:**
+<img width="917" alt="Screen Shot 2020-03-31 at 2 43 02 PM" src="https://user-images.githubusercontent.com/31424007/77991936-01a70880-7360-11ea-8c74-a538275c1a5c.png">
+
+
 
 

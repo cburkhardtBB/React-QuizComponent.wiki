@@ -1,6 +1,6 @@
 
 ## Postman
-Postman files can be generated from the Caulfield API Service by reading the README document.
+Postman files can be generated from the Caulfield API Service by executing commands in the README document.
 
 _**Repository Name:**_ [cgs-caulfield-api](https://github.com/x-team/cgs-caulfield-api)
 
@@ -34,7 +34,7 @@ _Example below shows endpoint: activity-gaurdian-link, but any endpoint can be u
 &nbsp;
 
 
-**1. Name the Preset in the _Header Preset Name_ field something like:`Sentral Headers`**
+**1. Name the Preset `Sentral Headers` in the input box where it says _Header Preset Name_**
 
 **2. Add required Key/Value pairs:**
 

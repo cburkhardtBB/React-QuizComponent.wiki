@@ -141,7 +141,7 @@ REACT_APP_MAINTENANCE_MODE=false
 
 ***
 
-## Start Order 
+## Project Start Order 
 Projects have to be started in specific order to work properly. The order is as follows:
 1. CGS Community Platform: command: `yarn dev`
 2. CGS Caulfield API Service: command: `yarn dev`

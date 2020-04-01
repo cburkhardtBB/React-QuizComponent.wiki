@@ -12,13 +12,13 @@ Using Postman is not as straight-forward as it seems in the README. There are a 
 src/provider/sentral/SentralAPI.json
 src/provider/sentral/collection.json
 ```
-3. Import the collection to Postman
+3. Import the collection to Postman from `src/provider/sentral/collection.json`
 4. Open any of the endpoints and start by configuring Presets. 
 
 ## Configuring Presets
 _Example below shows endpoint: activity-gaurdian-link, but any endpoint can be used._
 
-**Locate Presets in the UI of Postman:**
+**Locate Presets in the Headers section of the UI in Postman:**
 <img width="917" alt="Screen Shot 2020-03-31 at 2 43 02 PM" src="https://user-images.githubusercontent.com/31424007/77991936-01a70880-7360-11ea-8c74-a538275c1a5c.png">
 
 &nbsp;

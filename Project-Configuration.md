@@ -1,3 +1,13 @@
+## Table of Contents
+* [Project Configuration](#Project-Configuration)
+* [Project Quick Links](#Project-Quick-Links)
+    * [CGS Community Platform](#CGS-Community-Platform)
+    * [CGS Caulfield API Service](#Caulfield-API-Service)
+    * [CGS Frontend](#CGS-Frontend)
+* [Project Start Order](#Start-Order)
+* [User List](#User-List)
+* [Troubleshooting](#Troubleshooting)
+
 ## Project Configuration
 
 ### .env files

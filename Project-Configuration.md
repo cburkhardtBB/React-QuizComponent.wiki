@@ -83,7 +83,7 @@ SENTRAL_ENDPOINT=https://staging-sentral.caulfieldlife.com.au/restapi
 2. Make sure all other SENTRAL_* variables are commented out that are not being used
 3. Make sure that XHQ DEVELOPMENT tokens are not commented out
 ```
-XHQ_API_ACCESS_TOKEN=superlongtokengoeshere.getitfromyourprojectlead
+XHQ_API_ACCESS_TOKEN=******************************** (get key from project lead)
 XHQ_API_URL=https://dev.xhq-platform.com/graphql
 ```
 

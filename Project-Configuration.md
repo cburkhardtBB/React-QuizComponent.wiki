@@ -107,6 +107,10 @@ REACT_APP_API_WS_URI=ws://localhost:4000/subscriptions
 ##### How to run `UAT` environment:
 Make sure that the following environment variables are uncommented AND that you comment out the localhost:4000 variables with the same name as shown above in the `dev` section. 
 ```
+#REACT_APP_API_URI=http://localhost:4000
+#REACT_APP_API_HTTP_URI=http://localhost:4000
+#REACT_APP_API_WS_URI=ws://localhost:4000/subscriptions
+
 REACT_APP_ENV=dev
 REACT_APP_API_HTTP_URI=https://life-api.cgs-uat.com
 REACT_APP_API_WS_URI=ws://life-api.cgs-uat.com/subscriptions
@@ -140,13 +144,16 @@ For example, CGS Caulfield API Service needs to pull the updated schema from CGS
 
 
 ## User List
-In order to login to the Caulfield website after launching **cgs-caulfield-one-web**, you will need to obtain a user list from a project lead. This list contains usernames and passwords you can use to login to the website.
+In order to login to the Caulfield website after launching **cgs-caulfield-one-web**, you will need to use one of the users in the user list. This list contains usernames and passwords you can use to login to the website.
+
+The User List can be found at the following location:
+https://docs.google.com/spreadsheets/d/1ENrVyw3D9WP83NcKjVL_RSoupN4K-k-hxFSBQ9t0kXE/edit#gid=902357870
 
 ### User Emails
 The list of test users has email addresses in the following format:
 vqzw8gxd@caulfieldgs.vic.edu.au
 
-The above address starts with **vqzw8gxd**. This combination of letters and numbers is Sentral's Contact Code ("externalID" internally) that is needed to access users information.  
+The above address starts with **vqzw8gxd**. This combination of letters and numbers is Sentral's Contact Code ("externalId" internally) that is needed to access users information. This `externalId` is used on most requests to Sentral to find the member.
 
 _Sentral is Australia's cloud-based school management platform used by more than 3,000 schools._
 
